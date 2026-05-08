@@ -1,0 +1,14 @@
+backend/node_modules/
+backend/.env
+backend/zoho/
+backend/logs/
+
+windows-client/**/bin/
+windows-client/**/obj/
+windows-client/dist/*.exe
+windows-client/dist/*.zip
+
+*.log
+*.user
+*.suo
+.vs/
